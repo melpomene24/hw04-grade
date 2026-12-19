@@ -1,10 +1,11 @@
 # hw04-grade
+```text
 //ეს არის 0-ის შემთხვევა
 PS C:\Users\2025\Desktop\naruto> node grade.js
 needs review
 invalid score
 not passed
-PS C:\Users\2025\Desktop\naruto> 
+PS C:\Users\2025\Desktop\naruto>
 //ეს არის 50-ის შემთხვევაში
 PS C:\Users\2025\Desktop\naruto> node grade.js
 F
@@ -26,5 +27,6 @@ A
 excellent
 passed
 PS C:\Users\2025\Desktop\naruto> 
+```
 
 
